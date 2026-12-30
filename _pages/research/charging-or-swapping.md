@@ -36,15 +36,26 @@ If drivers are relaxed about time, the mix hardly matters. Even the network domi
 <p>Source: our paper</p>
 </figure>
 
-A map shows what is at stake. Cut Suzhou, a city of 13m people, into squares three kilometers across and place 300 stations by the same rules. If half of them swap batteries, they serve 53% of drivers in a real hurry. With ten chargers for every swapping station they serve only 24%, and service fades quickly outside the center.
+Think of it as a game of Go. The board is Shanghai, a city of 25m people, cut into squares three kilometers across. Swapping and charging take turns to place a station, each on the square where it will win the most drivers not yet served. Swapping opens near the middle of the city. Charging replies close by.
 
 <figure class="research-chart">
-<figcaption><strong>Suzhou, square by square</strong> <span>Share of hurried drivers served by 300 stations, in squares of 3 km by 3 km</span></figcaption>
+<figcaption><strong>The opening</strong> <span>Central Shanghai, first 20 stations in the order they are placed, drivers in a real hurry</span></figcaption>
 <picture>
-<source media="(max-width: 600px)" srcset="{{ '/assets/img/research/charts/charging-suzhou-s.svg' | relative_url }}" width="358" height="300">
-<img src="{{ '/assets/img/research/charts/charging-suzhou.svg' | relative_url }}" alt="Two grid maps of Suzhou. With half swapping stations, service spreads across the center and reaches the northern and southern towns. With ten chargers per swapping station, only the center is served well." width="704" height="452">
+<source media="(max-width: 600px)" srcset="{{ '/assets/img/research/charts/charging-opening-s.svg' | relative_url }}" width="358" height="330">
+<img src="{{ '/assets/img/research/charts/charging-opening.svg' | relative_url }}" alt="Map of central Shanghai as a board of squares. Swapping stations, in dark, and charging stations, in white, are numbered 1 to 20 in turn. The dark ones spread out from the center while the white ones stay close together." width="704" height="400">
 </picture>
-<p>An illustration for this article: our model run with the 2020 census and straight-line distances. The paper uses road travel times. Sources: National Bureau of Statistics; our calculations</p>
+<p>Squares of 3 km by 3 km. Stations 4 and 6 go on the same square as 2; 14, 16 and 20 on the same as 10; and 18 on the same as 12. An illustration for this article: our model run with the 2020 census and straight-line distances. The paper uses road travel times. Sources: Shanghai Municipal Statistics Bureau; our calculations</p>
+</figure>
+
+A pattern soon appears. A swapping station wins its square outright, so the next one moves on, and the dark stones spread across the city. A charger wins only a few of the hurried drivers around it, so others pile up on the same squares. After 300 turns the swapping stations stand on 150 different squares and the chargers on 19. Between them they serve 66% of drivers. If charging gets ten turns for every one of swapping, they serve only 35%.
+
+<figure class="research-chart">
+<figcaption><strong>The endgame</strong> <span>Shanghai after 300 stations, drivers in a real hurry</span></figcaption>
+<picture>
+<source media="(max-width: 600px)" srcset="{{ '/assets/img/research/charts/charging-endgame-s.svg' | relative_url }}" width="358" height="276">
+<img src="{{ '/assets/img/research/charts/charging-endgame.svg' | relative_url }}" alt="Two maps of Shanghai. When swapping and charging take turns, swapping stations cover the city. With ten chargers per swapping station, both kinds crowd into the center." width="704" height="440">
+</picture>
+<p>Same illustration and sources as above</p>
 </figure>
 
 Behind this lies a tipping-point. A bigger city puts more people within a longer drive of each station. When drivers are patient, those distant customers count, and next to a long drive the extra wait at a charger looks trivial. When they are not, only the people around the corner matter. They are close already, so building nearer to them achieves little. Only speed will do.
