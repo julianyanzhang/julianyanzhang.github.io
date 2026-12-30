@@ -252,6 +252,21 @@ html[data-theme-setting="light"] {
 }
 
 /* Research page: cards with a short summary beside an illustration. */
+.research-column {
+  margin-top: 1rem;
+
+  > h2 {
+    margin: 0 0 1rem;
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 1.25;
+  }
+
+  + .research-column {
+    margin-top: 2.5rem;
+  }
+}
+
 .research-cards {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
@@ -287,7 +302,7 @@ html[data-theme-setting="light"] {
     line-height: 1.2;
   }
 
-  h2 {
+  h3 {
     margin: 0.3rem 0 0.5rem;
     font-size: 1.1875rem;
     font-weight: 700;
@@ -295,12 +310,12 @@ html[data-theme-setting="light"] {
     text-wrap: pretty;
   }
 
-  h2 a {
+  h3 a {
     color: inherit;
     font-weight: 700;
   }
 
-  h2 a:hover {
+  h3 a:hover {
     color: var(--global-theme-color);
     text-decoration: underline;
     text-underline-offset: 3px;
@@ -342,7 +357,102 @@ html[data-theme-setting="light"] {
   }
 }
 
-/* Page title in the same bold weight as the card headlines. */
-.post-header:has(+ article .research-cards) .post-title {
+/* Page titles in the same bold weight as the card headlines. */
+.post-header:has(+ article .research-column) .post-title,
+.post-header:has(+ article .research-article) .post-title {
   font-weight: 700;
+}
+
+/* Research articles: one centered column, with a note on the paper at the end. */
+.post:has(> article .research-article) {
+  max-width: 44rem;
+  margin-inline: auto;
+}
+
+.post-header:has(+ article .research-article) {
+  .post-title {
+    font-size: 2.25rem;
+    line-height: 1.15;
+    text-wrap: balance;
+  }
+
+  .post-description {
+    margin: 0.75rem 0 1.75rem;
+    color: #5f6368;
+    font-size: 1.25rem;
+    line-height: 1.4;
+    text-wrap: pretty;
+  }
+}
+
+.research-article {
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-bottom: 2rem;
+  }
+
+  .research-body p {
+    margin: 0 0 1.25rem;
+    font-size: 1.125rem;
+    font-weight: 400;
+    line-height: 1.65;
+  }
+
+  /* Charts: heading and source are text, so they stay readable on a phone. */
+  .research-chart {
+    margin: 2rem 0 2.25rem;
+    padding: 0.875rem 0 0.75rem;
+    border-top: 1px solid #1f2328;
+    border-bottom: 1px solid var(--global-divider-color);
+
+    figcaption {
+      margin: 0 0 0.75rem;
+      text-align: left;
+    }
+
+    strong,
+    span {
+      display: block;
+      line-height: 1.35;
+    }
+
+    strong {
+      font-size: 1.125rem;
+      font-weight: 700;
+    }
+
+    span {
+      margin-top: 0.125rem;
+      font-size: 1rem;
+      font-weight: 400;
+      text-wrap: pretty;
+    }
+
+    img {
+      margin: 0;
+    }
+
+    p {
+      margin: 0.625rem 0 0;
+      color: #5f6368;
+      font-size: 0.8125rem;
+      line-height: 1.4;
+    }
+  }
+
+  .research-aside {
+    margin: 2.25rem 0 3rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--global-divider-color);
+  }
+
+  .research-aside p {
+    margin: 0 0 0.5rem;
+    color: #5f6368;
+    font-size: 0.9375rem;
+    font-weight: 400;
+    line-height: 1.5;
+  }
 }

@@ -1,44 +1,83 @@
-# One entry per card on the Research page, in this order.
-- topic: AI and finance
-  title: After a crash in China’s markets, DeepSeek stumbles
-  summary: Its glitches cluster on the fifth trading day, which suggests it shares computing power with a trading firm
-  source: Working paper
-  image: shared-chip.svg
-  alt: A computer chip shared by a chat bubble and a falling price chart
+# The Research page, column by column. Within a column: working papers first,
+# then published papers from newest to oldest. A column without papers is not shown.
+- column: AI and Electricity
+  papers:
+    - topic: AI and finance
+      title: After a crash in China’s markets, DeepSeek stumbles
+      summary: Its glitches cluster on the fifth trading day, which suggests it shares computing power with a trading firm
+      source: Working paper
+      article: /research/deepseek/
+      image: shared-chip.svg
+      alt: A computer chip shared by a chat bubble and a falling price chart
 
-- topic: Energy
-  title: AI unsettles power prices, but only in the heat
-  summary: In Virginia’s data-center hub, optimism about AI goes with wilder electricity prices on hot days, not cold ones
-  source: Working paper
-  image: heatwave-grid.svg
-  alt: A power line running from a pylon to a data center under a large sun
+    - topic: Energy
+      title: AI unsettles power prices, but only in the heat
+      summary: In Virginia’s data-center hub, optimism about AI goes with wilder electricity prices on hot days, not cold ones
+      source: Working paper
+      article: /research/heatwaves/
+      image: heatwave-grid.svg
+      alt: A power line running from a pylon to a data center under a large sun
 
-- topic: Electric vehicles
-  title: Charge the car, or swap the battery?
-  summary: A study of 46 Chinese cities finds that many slow chargers can replace a few fast swapping stations, unless drivers are in a hurry
-  source: Working paper
-  image: charge-or-swap.svg
-  alt: An electric car plugged into a charger while a fresh battery rises underneath
+    - topic: Electric vehicles
+      title: Charge the car, or swap the battery?
+      summary: A study of 46 Chinese cities finds that many slow chargers can replace a few fast swapping stations, unless drivers are in a hurry
+      source: Working paper
+      article: /research/charging-or-swapping/
+      image: charge-or-swap.svg
+      alt: An electric car plugged into a charger while a fresh battery rises underneath
 
-- topic: Corporate finance
-  title: When family leave becomes law, firms borrow more
-  summary: Leverage rises by about one percentage point after American states adopt paid family leave
-  source: International Review of Financial Analysis, accepted
-  image: family-leave.svg
-  alt: A pram at the top of a rising bar chart
+- column: Markets and Regulation
+  papers:
+    - topic: Activist investors
+      title: Somebody knows something
+      summary: Trading in certain options surges in the weeks before a quiet shareholder announces that it has turned activist
+      source: Working paper
+      article: /research/activist-options/
+      image: activist-options.svg
+      alt: Trading volume climbing just before a megaphone sounds
 
-- topic: Entrepreneurship
-  title: Can a rural business serve people, planet and profit?
-  summary: Lessons from 942 Chinese ventures, drawn from more than 20,000 minutes of television
-  source: Journal of Business Ethics, 2026
-  url: https://doi.org/10.1007/s10551-026-06313-9
-  image: rural-business.svg
-  alt: A farmhouse above furrowed fields at sunrise
+    - topic: Investors
+      title: Who pays up for good corporate behavior?
+      summary: In China, small investors and young ones reward firms that report on social responsibility
+      source: Sustainability Accounting, Management and Policy Journal, 2020
+      url: https://doi.org/10.1108/sampj-02-2019-0031
+      image: investors.svg
+      alt: A crowd of investors looking at a report with a leaf on its cover
 
-- topic: Investors
-  title: Who pays up for good corporate behavior?
-  summary: In China, small investors and young ones reward firms that report on social responsibility
-  source: Sustainability Accounting, Management and Policy Journal, 2020
-  url: https://doi.org/10.1108/sampj-02-2019-0031
-  image: investors.svg
-  alt: A crowd of investors looking at a report with a leaf on its cover
+- column: Statistical Theory and Algorithms
+  papers:
+    - topic: Robust estimation
+      title: When a few firms speak for everyone
+      summary: A median-of-means algorithm, with proofs, reveals when a handful of giants is driving a Poisson regression
+      source: Working paper
+      article: /research/few-firms/
+      image: few-firms.svg
+      alt: Firms sorted into groups, one of them holding a giant, with the middle result marked
+
+- column: Economic Theory
+  papers: []
+- column: Policy and Firms
+  papers:
+    - topic: Corporate finance
+      title: When family leave becomes law, firms borrow more
+      summary: Leverage rises by about one percentage point after American states adopt paid family leave
+      source: International Review of Financial Analysis, accepted
+      article: /research/family-leave/
+      image: family-leave.svg
+      alt: A pram at the top of a rising bar chart
+
+    - topic: Entrepreneurship
+      title: Can a rural business serve people, planet and profit?
+      summary: In China, ventures with a social mission earn more. Green ones earn less, unless local officials help with technology
+      source: Journal of Business Ethics, 2026
+      article: /research/rural-business/
+      image: rural-business.svg
+      alt: A farmhouse above furrowed fields at sunrise
+
+    - topic: Land and government
+      title: Cheap land, with strings attached
+      summary: In big Chinese cities, plots meant for schools, clinics and the like sell for about 15% less than others
+      source: Applied Economics, 2024
+      article: /research/cheap-land/
+      image: land-price.svg
+      alt: An empty building plot between city towers, with a sign showing a falling price
