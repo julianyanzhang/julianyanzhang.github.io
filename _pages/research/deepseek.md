@@ -19,7 +19,7 @@ In a new paper we look for the answer in public. DeepSeek runs a status page tha
 On the day of a crash, nothing much happens to the chatbot. Nor in the four trading days that follow. Then, on the fifth, it wobbles. DeepSeek had an incident on 46% of those days, twice the rate on comparable ones. By the sixth, all is normal again.
 
 <figure class="research-chart">
-<figcaption><strong>Give it five days</strong> <span>DeepSeek, share of days with an incident, %, by trading days since a crash in China’s stock-index futures</span></figcaption>
+<figcaption><strong>Give it five days</strong> <span>DeepSeek, share of days with an incident, %, by trading day. Day 0 is the fifth trading day after a crash in China’s stock-index futures</span></figcaption>
 <picture>
 <source media="(max-width: 600px)" srcset="{{ '/assets/img/research/charts/deepseek-days-s.svg' | relative_url }}" width="358" height="270">
 <img src="{{ '/assets/img/research/charts/deepseek-days.svg' | relative_url }}" alt="Column chart. DeepSeek had an incident on 46% of fifth days after a crash, against 23% of comparable days. No other day stands out as much." width="704" height="350">
