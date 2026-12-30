@@ -39,7 +39,10 @@
     - topic: Investors
       title: Who pays up for good corporate behavior?
       summary: In China, small investors and young ones reward firms that report on social responsibility
-      source: Sustainability Accounting, Management and Policy Journal, 2020
+      source: >-
+        Wang, S., Zhang, Y., Wang, G., & Chen, Z. (2020). Who can realize the “spot value” of corporate social responsibility?
+        Evidence from Chinese investors’ profiles. <em>Sustainability Accounting, Management and Policy Journal</em>,
+        <em>11</em>(4), 717–743. https://doi.org/10.1108/sampj-02-2019-0031
       url: https://doi.org/10.1108/sampj-02-2019-0031
       image: investors.svg
       alt: A crowd of investors looking at a report with a leaf on its cover
@@ -77,7 +80,7 @@
     - topic: Land and government
       title: Cheap land, with strings attached
       summary: In big Chinese cities, plots meant for schools, clinics and the like sell for about 15% less than others
-      source: Applied Economics, 2024
+      source: Applied Economics, 2025
       article: /research/cheap-land/
       image: land-price.svg
       alt: An empty building plot between city towers, with a sign showing a falling price

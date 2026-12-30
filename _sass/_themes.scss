@@ -328,6 +328,7 @@ html[data-theme-setting="light"] {
   }
 
   .research-source {
+    overflow-wrap: anywhere;
     margin-top: 0.75rem;
     color: #5f6368;
     font-size: 0.8125rem;
@@ -383,6 +384,11 @@ html[data-theme-setting="light"] {
     line-height: 1.4;
     text-wrap: pretty;
   }
+}
+
+.research-aside em,
+.research-source em {
+  color: inherit;
 }
 
 .research-article {
@@ -449,6 +455,7 @@ html[data-theme-setting="light"] {
   }
 
   .research-aside p {
+    overflow-wrap: anywhere;
     margin: 0 0 0.5rem;
     color: #5f6368;
     font-size: 0.9375rem;

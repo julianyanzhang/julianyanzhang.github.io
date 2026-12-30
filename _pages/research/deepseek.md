@@ -14,7 +14,7 @@ When a chatbot goes down, its users blame the engineers, or one another for aski
 
 DeepSeek has an unusual sibling. It was spun off in 2023 from High-Flyer, a quantitative hedge fund, along with the computing hardware the fund had built. The two share a founder. Trading models and chatbots both have an appetite for the same chips. What neither firm discloses is how those chips are divided, or who gives way when both want them at once.
 
-A new paper looks for the answer in public. DeepSeek runs a status page that records each time its service slows or fails. The authors lined up 107 such incidents, from May 2024 to October 2026, with the 29 worst days in China’s stock-index futures.
+In a new paper we look for the answer in public. DeepSeek runs a status page that records each time its service slows or fails. We lined up 107 such incidents, from May 2024 to October 2026, with the 29 worst days in China’s stock-index futures.
 
 On the day of a crash, nothing much happens to the chatbot. Nor in the four trading days that follow. Then, on the fifth, it wobbles. DeepSeek had an incident on 46% of those days, twice the rate on comparable ones. By the sixth, all is normal again.
 
@@ -24,7 +24,7 @@ On the day of a crash, nothing much happens to the chatbot. Nor in the four trad
 <source media="(max-width: 600px)" srcset="{{ '/assets/img/research/charts/deepseek-days-s.svg' | relative_url }}" width="358" height="270">
 <img src="{{ '/assets/img/research/charts/deepseek-days.svg' | relative_url }}" alt="Column chart. DeepSeek had an incident on 46% of fifth days after a crash, against 23% of comparable days. No other day stands out as much." width="704" height="350">
 </picture>
-<p>Black lines: average for comparable days without a crash. Source: Fang, Wang and Zhang</p>
+<p>Black lines: average for comparable days without a crash. Source: our paper</p>
 </figure>
 
 Why the fifth? For years China’s private funds had five working days to report changes to a fund, such as a new stop-loss line. The rule was replaced in 2023, but habits outlive rules. If funds still finish rebuilding their models after a crash on that timetable, their hunger for computing power should peak just then. The market offers a hint that they do: its jitters, too, end abruptly on day five.
@@ -37,14 +37,14 @@ Other explanations fit less well. Anxious investors pestering the chatbot would 
 <source media="(max-width: 600px)" srcset="{{ '/assets/img/research/charts/deepseek-kimi-s.svg' | relative_url }}" width="358" height="200">
 <img src="{{ '/assets/img/research/charts/deepseek-kimi.svg' | relative_url }}" alt="Bar chart. DeepSeek: 16% of all days, 53% of fifth days after a crash. Kimi: 18% and 5%." width="704" height="210">
 </picture>
-<p>Kimi: incidents affecting its AI models. Source: Fang, Wang and Zhang</p>
+<p>Kimi: incidents affecting its AI models. Source: our paper</p>
 </figure>
 
 The evidence is circumstantial. Nobody outside the two firms can see the chips being reassigned, and 29 crashes is a modest number. But the pattern matters beyond one company. Scholars have begun to treat AI outages as random accidents, handy for natural experiments. Some may not be so random. Regulators who track shared funding and shared clearing-houses may want to add shared computers to the list. And users of a free chatbot might like to know what else its machines are for.
 
 </div>
 <div class="research-aside">
-<p>A plain-language summary of a working paper by Wei Fang, Shiyu Wang and Julian Zhang.</p>
+<p>A plain-language summary of my working paper with Wei Fang and Shiyu Wang.</p>
 <p><a href="{{ '/research/' | relative_url }}">All research</a></p>
 </div>
 </div>

@@ -12,7 +12,7 @@ nav: false
 
 A good business, the thinking goes, can look after people, planet and profit all at once. The idea is known as the triple bottom line, and it is popular in boardrooms. It is harder to live by in a village, where money is short, skills are scarce and one bad harvest can finish a firm off.
 
-Evidence from such places is hard to come by. A paper in the Journal of Business Ethics found some in an unlikely archive: Chinese state television. For years a program on China Central Television sent reporters to interview people who had started businesses in the countryside. The authors turned more than 20,000 minutes of footage into text, and the text into data on 942 ventures. They noted which had a social purpose, such as creating jobs for neighbors, and which had a green one, such as cutting waste.
+Evidence from such places is hard to come by. For a paper in the Journal of Business Ethics we found some in an unlikely archive: Chinese state television. For years a program on China Central Television sent reporters to interview people who had started businesses in the countryside. We turned more than 20,000 minutes of footage into text, and the text into data on 942 ventures. We noted which had a social purpose, such as creating jobs for neighbors, and which had a green one, such as cutting waste.
 
 Doing good for people goes with doing well. Ventures with a social bent had revenues about 55% higher than others. Doing good for the planet does not. Those with a green bent earned about 30% less. Firms that tried both did a little better than the two figures would suggest, but only a little.
 
@@ -22,10 +22,10 @@ Doing good for people goes with doing well. Ventures with a social bent had reve
 <source media="(max-width: 600px)" srcset="{{ '/assets/img/research/charts/rural-revenue-s.svg' | relative_url }}" width="358" height="160">
 <img src="{{ '/assets/img/research/charts/rural-revenue.svg' | relative_url }}" alt="Bar chart. Ventures with a social purpose earn 55% more. Those with a green purpose earn 31% less." width="704" height="160">
 </picture>
-<p>942 ventures, after adjusting for other differences. Source: Wang, Zhang and Tian</p>
+<p>942 ventures, after adjusting for other differences. Source: our paper</p>
 </figure>
 
-What is wrong with being green? The paper points to technology. Clean methods are often new ones, and new methods go wrong. Green ventures were more likely to run into technical trouble, and technical trouble is bad for sales.
+What is wrong with being green? Our evidence points to technology. Clean methods are often new ones, and new methods go wrong. Green ventures were more likely to run into technical trouble, and technical trouble is bad for sales.
 
 Grand national campaigns are not enough to fix this. A drive against poverty did strengthen the link between social purpose and revenue. But a push for greener growth made life harder for green firms, at least to begin with, perhaps because expectations arrived before the know-how did.
 
@@ -35,7 +35,8 @@ Television is not a random sample. Producers like a success story, and ventures 
 
 </div>
 <div class="research-aside">
-<p>A plain-language summary of <a href="https://doi.org/10.1007/s10551-026-06313-9">a paper</a> by Shiyu Wang, Julian Zhang and Zongtao Tian, published in the Journal of Business Ethics.</p>
+<p>A plain-language summary of my paper with Shiyu Wang and Zongtao Tian:</p>
+<p>Wang, S., Zhang, Y. J., &amp; Tian, Z. (2026). Tailor-formulating the triple bottom line for rural sustainable entrepreneurship: Evidence from investigation cases in China. <em>Journal of Business Ethics</em>, <em>209</em>(1), 233–260. <a href="https://doi.org/10.1007/s10551-026-06313-9">https://doi.org/10.1007/s10551-026-06313-9</a></p>
 <p><a href="{{ '/research/' | relative_url }}">All research</a></p>
 </div>
 </div>
