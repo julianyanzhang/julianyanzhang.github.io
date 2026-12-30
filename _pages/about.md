@@ -6,7 +6,7 @@ subtitle: Assistant Professor of Finance, <a href="https://fof.cityu.edu.mo/en/l
 
 profile:
   align: right
-  image: julian_zhang_photo.jpg
+  image: julian_zhang_headshot.jpg
   image_circular: false
 
 selected_papers: false
