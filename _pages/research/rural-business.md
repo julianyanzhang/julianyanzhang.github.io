@@ -35,8 +35,7 @@ Television is not a random sample. Producers like a success story, and ventures 
 
 </div>
 <div class="research-aside">
-<p>A plain-language summary of my paper with Shiyu Wang and Zongtao Tian:</p>
-<p>Wang, S., Zhang, Y. J., &amp; Tian, Z. (2026). Tailor-formulating the triple bottom line for rural sustainable entrepreneurship: Evidence from investigation cases in China. <em>Journal of Business Ethics</em>, <em>209</em>(1), 233–260. <a href="https://doi.org/10.1007/s10551-026-06313-9">https://doi.org/10.1007/s10551-026-06313-9</a></p>
+<p class="research-note">Wang, S., Zhang, Y. J., &amp; Tian, Z. (2026). Tailor-formulating the triple bottom line for rural sustainable entrepreneurship: Evidence from investigation cases in China. <em>Journal of Business Ethics</em>, <em>209</em>(1), 233–260. <a href="https://doi.org/10.1007/s10551-026-06313-9">https://doi.org/10.1007/s10551-026-06313-9</a></p>
 <p><a href="{{ '/research/' | relative_url }}">All research</a></p>
 </div>
 </div>

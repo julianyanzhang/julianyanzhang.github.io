@@ -57,7 +57,7 @@ For planners the message is a practical one. Before arguing about plugs and robo
 
 </div>
 <div class="research-aside">
-<p>A plain-language summary of my working paper with Zhengxun Yang and Shiyu Wang.</p>
+<p class="research-note">Yang, Z., Wang, S., &amp; Zhang, Y. J. (2026). Working paper.</p>
 <p><a href="{{ '/research/' | relative_url }}">All research</a></p>
 </div>
 </div>

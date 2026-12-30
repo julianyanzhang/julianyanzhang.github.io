@@ -386,9 +386,14 @@ html[data-theme-setting="light"] {
   }
 }
 
-.research-aside em,
-.research-source em {
-  color: inherit;
+/* The note on the paper is in italics, so the journal name is upright. */
+.research-note {
+  font-style: italic;
+
+  em {
+    color: inherit;
+    font-style: normal;
+  }
 }
 
 .research-article {

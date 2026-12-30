@@ -42,7 +42,7 @@ We are careful to call this an association. We cannot switch data centers off to
 
 </div>
 <div class="research-aside">
-<p>A plain-language summary of my working paper with Yiting Wang and Shiyu Wang.</p>
+<p class="research-note">Wang, Y., Wang, S., &amp; Zhang, Y. J. (2026). Working paper.</p>
 <p><a href="{{ '/research/' | relative_url }}">All research</a></p>
 </div>
 </div>

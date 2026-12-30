@@ -39,8 +39,7 @@ One percentage point is hardly a debt crisis. Nor is it an argument against lett
 
 </div>
 <div class="research-aside">
-<p>A plain-language summary of my paper with Lin Deng and Shiyu Wang:</p>
-<p>Deng, L., Wang, S., &amp; Zhang, Y. J. (in press). From policy to balance sheet: Paid family leave and corporate leverage. <em>International Review of Financial Analysis</em>.</p>
+<p class="research-note">Deng, L., Wang, S., &amp; Zhang, Y. J. (in press). From policy to balance sheet: Paid family leave and corporate leverage. <em>International Review of Financial Analysis</em>.</p>
 <p><a href="{{ '/research/' | relative_url }}">All research</a></p>
 </div>
 </div>

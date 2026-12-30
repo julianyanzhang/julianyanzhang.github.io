@@ -44,7 +44,7 @@ The rules have since been tightened. The Securities and Exchange Commission has 
 
 </div>
 <div class="research-aside">
-<p>A plain-language summary of my working paper with Vladimir Ivanov and Ivalina Kalcheva.</p>
+<p class="research-note">Ivanov, V., Kalcheva, I., &amp; Zhang, J. Y. (2026). Working paper.</p>
 <p>The Securities and Exchange Commission disclaims responsibility for any private publication or statement of any SEC employee or Commissioner. This article expresses the authors’ views and does not necessarily reflect those of the Commission, the Commissioners, or other members of the staff.</p>
 <p><a href="{{ '/research/' | relative_url }}">All research</a></p>
 </div>

@@ -44,8 +44,7 @@ That does not make it harmless. A price that hides a subsidy is hard to check, a
 
 </div>
 <div class="research-aside">
-<p>A plain-language summary of my paper with Shiyu Wang:</p>
-<p>Zhang, Y., &amp; Wang, S. (2025). Political burden of local government and land insider trading in major Chinese cities. <em>Applied Economics</em>, <em>57</em>(46), 7543–7557. <a href="https://doi.org/10.1080/00036846.2024.2393453">https://doi.org/10.1080/00036846.2024.2393453</a></p>
+<p class="research-note">Zhang, Y., &amp; Wang, S. (2025). Political burden of local government and land insider trading in major Chinese cities. <em>Applied Economics</em>, <em>57</em>(46), 7543–7557. <a href="https://doi.org/10.1080/00036846.2024.2393453">https://doi.org/10.1080/00036846.2024.2393453</a></p>
 <p><a href="{{ '/research/' | relative_url }}">All research</a></p>
 </div>
 </div>

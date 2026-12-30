@@ -44,7 +44,7 @@ The evidence is circumstantial. Nobody outside the two firms can see the chips b
 
 </div>
 <div class="research-aside">
-<p>A plain-language summary of my working paper with Wei Fang and Shiyu Wang.</p>
+<p class="research-note">Fang, W., Wang, S., &amp; Zhang, Y. J. (2026). Working paper.</p>
 <p><a href="{{ '/research/' | relative_url }}">All research</a></p>
 </div>
 </div>

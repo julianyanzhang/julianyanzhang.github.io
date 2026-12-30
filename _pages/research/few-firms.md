@@ -48,7 +48,7 @@ The check is no cure-all. With fewer than 50 or so clusters, shuffling them achi
 
 </div>
 <div class="research-aside">
-<p>A plain-language summary of my working paper with Pengfei Liu, Shiyu Wang, Xiaoyang Zhang and Yingying Zhou.</p>
+<p class="research-note">Liu, P., Wang, S., Zhang, J. Y., Zhang, X., &amp; Zhou, Y. (2026). Working paper.</p>
 <p><a href="{{ '/research/' | relative_url }}">All research</a></p>
 </div>
 </div>
