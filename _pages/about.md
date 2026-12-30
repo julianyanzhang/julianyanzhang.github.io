@@ -4,6 +4,11 @@ title: about
 permalink: /
 subtitle: Assistant Professor of Finance, <a href="https://fof.cityu.edu.mo/en/list-13/514">City University of Macau</a>
 
+profile:
+  align: right
+  image: julian_zhang.jpg
+  image_circular: false
+
 selected_papers: false
 social: false
 
