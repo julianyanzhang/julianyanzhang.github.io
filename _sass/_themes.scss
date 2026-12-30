@@ -213,16 +213,16 @@ html[data-theme-setting="light"] {
   font-weight: 400;
 }
 
-/* About page: photo and text column share the same vertical centre. */
+/* About page: the top of the name lines up with the top edge of the photo. */
 @media (min-width: 768px) {
   .post:has(> article > .profile) {
     display: grid;
     grid-template-columns: minmax(0, 1fr) 30%;
-    grid-template-rows: 1fr auto auto 1fr;
+    grid-template-rows: auto 1fr;
     column-gap: 2rem;
 
     > .post-header {
-      grid-area: 2 / 1;
+      grid-area: 1 / 1;
       margin-bottom: 0;
     }
 
@@ -232,9 +232,9 @@ html[data-theme-setting="light"] {
 
     > article > .profile {
       grid-area: 1 / 2 / -1 / 3;
-      align-self: center;
+      align-self: start;
       width: 100%;
-      margin: 0;
+      margin: 0.5625rem 0 0; /* space above the capitals in the name */
     }
 
     > article > .profile figure {
@@ -242,7 +242,7 @@ html[data-theme-setting="light"] {
     }
 
     > article > .clearfix {
-      grid-area: 3 / 1;
+      grid-area: 2 / 1;
     }
 
     > article > .clearfix > p:last-child {
