@@ -265,10 +265,15 @@ html[data-theme-setting="light"] {
     border-top: 1px solid var(--global-divider-color);
   }
 
+  .research-image {
+    aspect-ratio: 1;
+  }
+
   img {
     display: block;
     width: 100%;
-    height: auto;
+    height: 100%;
+    object-fit: cover;
   }
 
   p {
@@ -320,5 +325,24 @@ html[data-theme-setting="light"] {
   .research-cards {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     column-gap: 2.5rem;
+    align-items: start;
+
+    /* The picture runs from the top of the label to the last line of text. */
+    .research-image {
+      position: relative;
+      align-self: stretch;
+      aspect-ratio: auto;
+      margin: 0.1875rem 0 0.3125rem;
+    }
+
+    img {
+      position: absolute;
+      inset: 0;
+    }
   }
+}
+
+/* Page title in the same bold weight as the card headlines. */
+.post-header:has(+ article .research-cards) .post-title {
+  font-weight: 700;
 }

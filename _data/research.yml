@@ -1,4 +1,25 @@
 # One entry per card on the Research page, in this order.
+- topic: AI and finance
+  title: After a crash in China’s markets, DeepSeek stumbles
+  summary: Its glitches cluster on the fifth trading day, which suggests it shares computing power with a trading firm
+  source: Working paper
+  image: shared-chip.svg
+  alt: A computer chip shared by a chat bubble and a falling price chart
+
+- topic: Energy
+  title: AI unsettles power prices, but only in the heat
+  summary: In Virginia’s data-center hub, optimism about AI goes with wilder electricity prices on hot days, not cold ones
+  source: Working paper
+  image: heatwave-grid.svg
+  alt: A power line running from a pylon to a data center under a large sun
+
+- topic: Electric vehicles
+  title: Charge the car, or swap the battery?
+  summary: A study of 46 Chinese cities finds that many slow chargers can replace a few fast swapping stations, unless drivers are in a hurry
+  source: Working paper
+  image: charge-or-swap.svg
+  alt: An electric car plugged into a charger while a fresh battery rises underneath
+
 - topic: Corporate finance
   title: When family leave becomes law, firms borrow more
   summary: Leverage rises by about one percentage point after American states adopt paid family leave
@@ -8,7 +29,7 @@
 
 - topic: Entrepreneurship
   title: Can a rural business serve people, planet and profit?
-  summary: Lessons from 942 Chinese ventures, drawn from 20,000 minutes of television
+  summary: Lessons from 942 Chinese ventures, drawn from more than 20,000 minutes of television
   source: Journal of Business Ethics, 2026
   url: https://doi.org/10.1007/s10551-026-06313-9
   image: rural-business.svg

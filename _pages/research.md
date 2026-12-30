@@ -15,7 +15,9 @@ nav_order: 1
       <p class="research-summary">{{ item.summary }}</p>
       <p class="research-source">{{ item.source }}</p>
     </div>
-    <img src="{{ '/assets/img/research/' | append: item.image | relative_url }}" alt="{{ item.alt }}" width="640" height="360">
+    <div class="research-image">
+      <img src="{{ '/assets/img/research/' | append: item.image | relative_url }}" alt="{{ item.alt }}" width="400" height="400">
+    </div>
   </section>
 {% endfor %}
 </div>
