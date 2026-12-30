@@ -1,3 +1,2 @@
-# Social links shown at the bottom of the about page, in this order.
-# See https://github.com/george-gca/jekyll-socials
-orcid_id: 0000-0003-0500-824X
+# Social links for the about page. None are shown.
+{}

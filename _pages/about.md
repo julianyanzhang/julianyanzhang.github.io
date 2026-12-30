@@ -5,7 +5,7 @@ permalink: /
 subtitle: Assistant Professor of Finance, <a href="https://fof.cityu.edu.mo/en/list-13/514">City University of Macau</a>
 
 selected_papers: false
-social: true # includes social icons at the bottom of the page
+social: false
 
 announcements:
   enabled: false
