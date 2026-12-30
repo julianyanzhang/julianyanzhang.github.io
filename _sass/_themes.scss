@@ -7,11 +7,11 @@
 :root {
   color-scheme: light;
   --global-bg-color: #{v.$white-color};
-  --global-code-bg-color: rgba(0, 33, 69, 0.05);
+  --global-code-bg-color: rgba(31, 46, 122, 0.05);
   --global-text-color: #{v.$black-color};
   --global-text-color-light: #{v.$grey-color};
-  --global-theme-color: #002145;
-  --global-hover-color: #0055b7;
+  --global-theme-color: #1f2e7a;
+  --global-hover-color: #4169e1;
   --global-hover-text-color: #{v.$white-color};
   --global-footer-bg-color: #{v.$grey-color-dark};
   --global-footer-text-color: #{v.$grey-color-light};
